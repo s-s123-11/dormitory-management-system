@@ -1,0 +1,29 @@
+# Django框架（兼容Python3.10）
+Django==4.2.17
+
+# DRF接口框架（兼容Python3.10与Django4.2）
+djangorestframework==3.15.1
+
+# 跨域处理（兼容Python3.10）
+django-cors-headers==4.3.1
+
+# MySQL驱动（兼容Python3.10 + MySQL8.0）
+PyMySQL==1.1.1
+
+# Excel处理（兼容Python3.10）
+openpyxl==3.1.5
+
+# 日志管理（兼容Python3.10）
+loguru==0.7.3
+
+# JWT认证（兼容Python3.10）
+djangorestframework-simplejwt==5.3.1
+
+# 接口文档（兼容Python3.10）
+drf-spectacular==0.27.2
+
+# 图片处理
+Pillow==10.4.0
+
+# 密码学库（用于MySQL连接）
+cryptography==42.0.8
